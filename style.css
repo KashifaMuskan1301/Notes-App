@@ -1,0 +1,77 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#fef9c3;
+    text-align:center;
+}
+
+h1{
+    margin:20px;
+}
+
+.top-bar{
+    margin-bottom:20px;
+}
+
+input{
+    padding:10px;
+    width:250px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    background:#f59e0b;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#d97706;
+}
+
+/* NOTES BOARD */
+#notesContainer{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+/* STICKY NOTE */
+.note{
+    width:200px;
+    min-height:120px;
+    padding:15px;
+    background:#fde68a;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+    transform:rotate(-2deg);
+    position:relative;
+    transition:.3s;
+    text-align:left;
+}
+
+.note:hover{
+    transform:scale(1.05);
+}
+
+/* buttons */
+.note button{
+    margin-top:10px;
+    margin-right:5px;
+    padding:5px 8px;
+    font-size:12px;
+}
+
+.delete{
+    background:#ef4444;
+}
+
+.edit{
+    background:#22c55e;
+}
